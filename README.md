@@ -3,7 +3,8 @@ Installation & Setup
 git clone https://github.com/chaheti89/text_classifier.gitgit clone https://github.com/chaheti89/text_classifier.git
 cd text_classifier
 2 — Create a virtual environment:
-bash# Windows
+bash
+# Windows
 python -m venv venv
 venv\Scripts\activate
 
